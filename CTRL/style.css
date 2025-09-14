@@ -1,0 +1,572 @@
+/* =============================================
+   1. Reset & Basic Setup
+   ============================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "IBM Plex Sans Thai", sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+/* =============================================
+   2. Header Styles
+   ============================================= */
+.site-header {
+    background-color: rgba(26, 26, 26, 0.8);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.container {
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container-full {
+    max-width: none;
+    padding: 0 80px;
+}
+
+.logo-link img {
+    height: 100%;
+    display: block;
+}
+
+.main-nav a {
+    color: #a0a0a0;
+    text-decoration: none;
+    margin: 0 30px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.main-nav a:hover {
+    color: #fff;
+}
+
+.main-nav a.active { 
+    color: #ff4d4d;
+    border-bottom-color: #ff4d4d;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.icon-link {
+    color: #a0a0a0;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.icon-link:hover {
+    color: #fff;
+}
+
+
+/* =============================================
+   3. Hero Section
+   ============================================= */
+.hero-section {
+    height: 100vh;
+    background-image: url('img-hero/Header.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 85px;
+}
+
+.hero-brands {
+    width: 100%;
+    background-color: oklab(76.676% 0 -0.00009 / 0.4); 
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: absolute;
+    top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    gap: 1px;
+}
+
+.brand-logo {
+    width: 150px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.2s ease;
+}
+
+.brand-logo:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+.hero-actions-left,
+.hero-actions-right {
+    position: absolute;
+}
+
+.hero-actions-left {
+    top: 62%; 
+    left: 11%; 
+}
+
+.hero-actions-right {
+    top: 88%; 
+    right: 6.5%; 
+}
+
+.btn-hero {
+    background-color: rgba(124, 0, 0, 1); 
+    border: 1px solid rgba(104, 0, 0, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 35px;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(5px);
+    font-size: 24px;
+    font-weight: 700;
+    
+}
+
+.btn-hero:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: black;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =============================================
+   4. Pre-Product Section
+   ============================================= */
+.pre-product-section {
+    height: 455px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden; 
+    background-color: black;
+    position: relative;
+}
+
+.content-wrapper-new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    width: 80%;
+}
+
+.logo-2 img {
+    height: 60%;
+    border-bottom: 1px solid #ffffff; 
+    padding-bottom: 15px;
+    margin-bottom: 20px; 
+}
+
+.pre-product-section h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.keycap-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+}
+
+.divider {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #ffffff;
+}
+
+.keycap-pic {
+    position: relative;
+    flex-shrink: 0;
+    margin: 0 40px;
+}
+
+.keycap-pic img {
+    height: 100%;
+    opacity: 1;
+}
+
+.btn-call-to-action {
+    background-color: rgba(56, 56, 56, 0.8); 
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 50px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    transition: all 0.2s ease;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: max-content;
+}
+
+.btn-call-to-action:hover {
+    background-color: rgba(105, 0, 0, 1);
+    border-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(155, 0, 0, 0.1);
+}
+
+/* =============================================
+   5. Product Section 
+   ============================================= */
+.product-section {
+    padding: 100px 0;
+    background-color: #ffffff; /* สีพื้นหลังเข้มกว่า body เล็กน้อย */
+}
+
+.product-section .container {
+    flex-direction: column;
+}
+
+.product-section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.product-section-header h2 {
+    font-size: 20px;
+    color: #000000;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.product-section-header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.product-section-header p {
+    font-size: 16px;
+    font-weight: 300;
+    color: #000000;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #333;
+}
+
+.product-filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    
+    border-bottom: 1px solid #333;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+}
+
+.filter-group span {
+    color: #000000;
+    margin-right: 10px;
+}
+
+select {
+    background-color: transparent;
+    color: #000000;
+    border: none; /* ★★★ เอาขอบสี่เหลี่ยมออก ★★★ */
+    padding: 8px 0; /* ปรับ padding ให้ชิดซ้าย */
+    font-family: "IBM Plex Sans Thai", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0 center;
+    background-size: 1em;
+    padding-right: 1.5em; /* เว้นที่ให้ลูกศร */
+}
+
+select option {
+    background-color: transparent;
+}
+
+/* --- ส่วนที่แก้ไข: จัดแบรนด์ฟิลเตอร์ให้อยู่กลาง --- */
+.brand-filters {
+    flex-grow: 1;
+    justify-content: center;
+    gap: 20px;
+    padding-right: 160px;
+}
+
+.brand-filter {
+    color: #863737;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- ส่วนที่แก้ไข: สร้าง "กรอบ" ให้โลโก้ฟิลเตอร์ --- */
+.brand-logo-filter img {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    opacity: 0.25;
+    padding: 0 10px;
+    
+}
+
+.brand-logo-filter img.active {
+    opacity: 1;
+    border-bottom: #000;
+    padding-bottom: 1px;
+    border-bottom: 0px solid transparent;
+}
+
+.brand-logo-filter img:hover {
+    transition: 0.2s;
+    opacity: 0.5;
+}
+
+/* --- ส่วนที่แก้ไข: ทำให้ "รูปภาพ" พอดีกับกรอบ --- */
+.brand-logo-filter img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+/* --- ส่วนที่แก้ไข: ปรับสไตล์ Active State ใหม่ --- */
+.brand-filter.active {
+     color: #000;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+.product-card {
+    background-color: #ffffff;
+    text-align: left;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    border-color: #ddd;
+}
+
+.product-image img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.product-details {
+    padding: 15px;
+}
+
+.product-name {
+    font-size: 15px;
+    margin-bottom: 10px;
+    height: 50px;
+    overflow: hidden;
+    color: black;
+    font-weight: bold;
+}
+
+.product-rating {
+    font-size: 16px;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+.product-price-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+}
+
+.fa-cart-plus {
+    cursor: pointer;
+    color: #a0a0a0;
+    font-size: 1.2rem;
+    transition: color 0.2s ease;
+}
+
+.fa-cart-plus:hover {
+    color: #000000;
+}
+
+.load-more-container {
+    text-align: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.btn-showall {
+    width: 157px;
+    height: 55px;
+    font-family: "IBM Plex Sans Thai", sans-serif;
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+    padding: 12px 40px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-radius: 4px;
+}
+
+.btn-showall:hover {
+    background-color: #444;
+}
+
+/* ซ่อนสินค้าแถวที่ 3 เป็นต้นไปในตอนแรก */
+.product-card:nth-child(n+10) {
+    display: none;
+}
+
+/* 5 pre-custom-section */
+
+.pre-custom-section {
+    background-image: url('/img-hero/pre-cus.png'); /* <-- อย่าลืมแก้ชื่อไฟล์รูปภาพนะ */;
+     background-size: 100%;
+     height: 500px;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.pre-custom-content p {
+    font-size: 24px;
+    font-weight: 300;
+    padding-bottom: 10px;
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 8px; /* เพิ่มระยะห่างเส้นใต้ */
+}
+
+.pre-custom-content h1 {
+    font-size: 40px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.pre-custom-content h2 {
+    font-size: 22px;
+    font-weight: 200;
+    color: #757575;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.pre-custom-action {
+    position: relative; /* ทำให้เป็น "กระดาน" */
+    display: inline-block; /* ทำให้ขนาดพอดีกับรูป */
+}
+
+.btn-pre-custom {
+    background-color: rgba(255, 255, 255, 0.8);
+    font-size: 20px;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 15px 40px;    
+    position: absolute; /* ทำให้ "ลอย" */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* จัดให้อยู่กลางเป๊ะๆ */
+    transition: all 0.2s ease;
+    width: max-content;
+}
+
+.btn-pre-custom:hover {
+    background-color: #fff;
+    transform: translate(-50%, -50%) scale(1.05); /* ขยายใหญ่ขึ้นเล็กน้อย */
+}
+
+/* =============================================
+   5. Page Section (Placeholder)
+   ============================================= */
+.page-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
